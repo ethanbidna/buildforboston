@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://buildforboston.com/sitemap.xml

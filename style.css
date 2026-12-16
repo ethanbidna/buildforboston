@@ -3,10 +3,11 @@
 body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.55 "Helvetica Neue",Arial,sans-serif}
 header,footer,nav,.brand{display:flex;align-items:center;gap:3vw}
 header,footer{padding:20px 6%;justify-content:space-between;font-size:16px}
-.collaboration{display:grid;grid-template-columns:1fr 1.2fr;gap:4vw}
+.collaboration{background:#dceafa;display:grid;grid-template-columns:1fr 1.2fr;gap:4vw}
 .collaboration h2{font-size:clamp(36px,4vw,68px);margin:0}
 .collaboration p{max-width:64ch;margin:0;font-size:18px}
-.collaboration .sponsor{margin-top:22px}
+.collaboration p+p,.collaboration .sponsor{margin-top:22px}
+.collaboration .sponsor{display:flex;align-items:center;gap:10px;font-size:15px}
 .sponsor a{display:inline-flex;align-items:center;gap:8px;margin-right:4px;vertical-align:middle;font-size:22px}
 header,section{border-bottom:2px solid}
 .brand{gap:10px;font-size:23px;letter-spacing:-1.2px;font-weight:900}
@@ -23,7 +24,7 @@ h1,h2,h3{letter-spacing:-.064em;line-height:1;margin:20px 0}
 h1{font-size:9.8vw;line-height:.88;font-weight:900;-webkit-text-stroke:.022em}
 em{font-style:normal;color:var(--red)}
 p{max-width:550px;margin:28px 0;font-size:clamp(18px,1.53vw,26px)}
-.hero .btn,#join .btn{padding:16px 25px}
+.hero .btn{padding:16px 25px}
 .more{margin-left:22px;font-size:16px;display:inline-block}
 h2,.section-title{font-size:clamp(44px,5.2vw,100px);margin-bottom:42px}
 .section-title{line-height:1;-webkit-text-stroke:0}
@@ -32,7 +33,11 @@ h3{font-size:30px;letter-spacing:-.04em}
 article{padding-right:3vw;position:relative}
 article:not(:last-child):before{content:'';position:absolute;top:20px;width:100%;height:6px;background:var(--red)}
 b{display:grid;place-items:center;border:5px solid var(--red);background:var(--paper);border-radius:50%;width:46px;height:46px;position:relative}
-#ideas{background:#dceafa}
+#ideas{background:#fee9cc}
+.idea-list{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.idea-list > div{border-top:1px solid;padding-top:20px}
+.idea-list h3{margin:0 0 12px}
+.idea-list p{font-size:18px;margin:0}
 #ideas h2{margin-bottom:0}
 details{border-top:1px solid;padding:22px 0}
 summary{cursor:pointer;font-weight:bold;font-size:clamp(20px,2vw,32px);letter-spacing:-.035em;list-style:none;display:flex;justify-content:space-between;gap:20px}
@@ -41,7 +46,6 @@ summary:after{content:'+'}
 details[open] summary{margin-bottom:14px}
 details[open] summary:after{content:'−'}
 #join{background:var(--ink);color:var(--paper)}
-#join .btn{background:var(--paper);color:var(--ink)}
 @media(max-width:1050px){.more{display:none}.hero > img{width:59%}footer{flex-wrap:wrap}}
 @media(max-width:800px){
 header{flex-wrap:wrap;gap:15px;padding:16px 5%}
@@ -52,7 +56,7 @@ section,.hero{padding:46px 6%}
 .hero{display:flex;flex-direction:column-reverse;padding-bottom:0}
 .hero div{width:100%}.hero > img{position:static;width:114%;height:auto;margin:-4% -7% 0;mask-image:linear-gradient(transparent,#000 12%)}
 h1{font-size:19vw}p{margin:22px 0}
-.collaboration{grid-template-columns:1fr;gap:20px}
+.collaboration,.idea-list{grid-template-columns:1fr;gap:20px}
 .grid{display:block}article{padding:0 0 36px 60px}b{position:absolute;left:0;top:-8px}
 article:not(:last-child):before{left:20px;width:6px;height:115%}
 h3{margin:0 0 12px;font-size:26px}footer{align-items:start;flex-direction:column;font-size:15px}
