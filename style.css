@@ -38,7 +38,9 @@ b{display:grid;place-items:center;border:5px solid var(--red);background:var(--p
 .idea-list > div{border-top:1px solid;padding-top:20px}
 .idea-list h3{margin:0 0 12px}
 .idea-list p{font-size:18px;margin:0}
-#ideas h2{margin-bottom:0}
+#ideas > h2,#join > h2{margin-bottom:0;text-align:center}
+#ideas > p,#join > p{max-width:42ch;margin:20px auto 32px;font-size:clamp(21px,2.15vw,30px);line-height:1.4;text-align:center}
+#join > p{margin-bottom:0}
 details{border-top:1px solid;padding:22px 0}
 summary{cursor:pointer;font-weight:bold;font-size:clamp(20px,2vw,32px);letter-spacing:-.035em;list-style:none;display:flex;justify-content:space-between;gap:20px}
 summary::-webkit-details-marker{display:none}
