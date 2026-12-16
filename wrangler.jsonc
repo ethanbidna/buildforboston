@@ -1,0 +1,9 @@
+{
+ "name":"buildforboston",
+ "compatibility_date":"2026-01-01",
+ "assets":{"directory":"./dist"},
+ "routes":[
+  {"pattern":"buildforboston.com","custom_domain":true},
+  {"pattern":"www.buildforboston.com","custom_domain":true}
+ ]
+}

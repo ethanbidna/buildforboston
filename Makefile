@@ -1,0 +1,5 @@
+.PHONY: deploy
+deploy:
+	mkdir -p dist
+	git archive HEAD index.html faq.html mark.svg boston.jpg style.css | tar -x -C dist
+	npx --yes wrangler@4.174.0 deploy
