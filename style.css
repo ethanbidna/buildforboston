@@ -70,3 +70,34 @@ h1{font-size:19vw}p{margin:22px 0}
 article:not(:last-child):before{left:20px;width:6px;height:115%}
 h3{margin:0 0 12px;font-size:26px}footer{align-items:start;flex-direction:column;font-size:15px}
 }
+
+.community{max-width:1100px;margin:auto;padding:38px 6% 68px;min-height:60vh}
+.community .section-title{font-size:clamp(43px,6vw,76px);margin:34px 0 20px;overflow-wrap:anywhere}
+.community h2{font-size:clamp(26px,3vw,40px);margin:0 0 14px}
+.community p{font-size:18px;max-width:70ch;margin:12px 0 20px;overflow-wrap:anywhere}
+.community .community-intro{font-size:clamp(20px,2.4vw,26px)}
+.community-nav{justify-content:flex-start;flex-wrap:wrap;gap:10px 24px;width:auto}
+.community-nav a{font-size:16px}
+.community-actions{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px;margin:18px 0}
+.community-action{display:inline-block}
+.community .btn{font-family:inherit;font-weight:700;border:0;cursor:pointer;line-height:1.45}
+.community-form{display:grid;max-width:620px;gap:8px;margin:18px 0}
+.community-form label,.project-filters label,.community-actions label{display:grid;gap:5px;font-size:16px;font-weight:700;margin-top:5px}
+.community-form :is(input,textarea),.community select{width:100%;padding:9px 12px;border:1px solid var(--ink);background:#fffdf8;color:var(--ink);border-radius:7px;font:inherit}
+.community-form textarea{resize:vertical}
+.community-form .btn{justify-self:start;margin-top:8px}
+.community :is(button,input,textarea,select,a):focus-visible{outline:3px solid #bb320c;outline-offset:3px}
+.project-filters{display:flex;align-items:flex-end;flex-wrap:wrap;gap:12px;margin:28px 0}
+.project-filters label{flex:1 1 140px}
+.project-filters a{font-size:16px;padding:10px 0}
+.project-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;padding:0;list-style:none}
+.project-cards li,.community .community-empty{background:#dceafa;padding:20px;border-radius:8px}
+.project-cards h2{font-size:25px;line-height:1.15;overflow-wrap:anywhere}
+.project-cards p:last-child{margin-bottom:0}
+.community .project-meta{font-size:15px;margin:0 0 10px}
+.community-section{border:0;border-top:1px solid var(--ink);padding:23px 0 4px;margin-top:24px}
+.community-text,.community-posts p{white-space:pre-wrap}
+.community-posts{padding:0;list-style:none}
+.community-posts li{border-bottom:1px solid #acb5c0;padding:12px 0}
+.project-links{overflow-wrap:anywhere}
+.community-photo{border-radius:50%;object-fit:cover}
