@@ -50,7 +50,32 @@
 </div>
 </section>
 <section id="join"><h2>Join our next build night</h2>
-<p>We’re getting Build for Boston off the ground. We’ll post the date, location, and how to sign up here once the details are set.</p>
+<p>We’re getting Build for Boston off the ground. Sign up to get an email when the next date and location are set.</p>
+<form class="updates-form" action="/subscribe" method="post">
+<label for="updates-email">Email Address</label>
+<div><input id="updates-email" type="email" name="email" autocomplete="email" maxlength="254" required>
+<button class="btn" type="submit">Get Build Night Updates</button></div>
+<output aria-live="polite"></output>
+</form>
+<script>
+const form = document.querySelector('.updates-form');
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  const button = form.querySelector('button');
+  const status = form.querySelector('output');
+  button.disabled = true;
+  status.textContent = 'Signing up…';
+  try {
+    const response = await fetch(form.action, {method: 'POST', body: new URLSearchParams(new FormData(form))});
+    status.textContent = await response.text();
+    if (response.ok) form.reset();
+  } catch {
+    status.textContent = 'Could not sign up. Please try again.';
+  } finally {
+    button.disabled = false;
+  }
+});
+</script>
 </section>
 </main>
 <footer><a class="brand" href="./"><img width="36" height="36" src="mark.svg" alt="">Build for Boston</a><a href="mailto:admin@buildforboston.com">admin@buildforboston.com</a></footer>

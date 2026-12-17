@@ -41,6 +41,13 @@ b{display:grid;place-items:center;border:5px solid var(--red);background:var(--p
 #ideas > h2,#join > h2{margin-bottom:0;text-align:center}
 #ideas > p,#join > p{max-width:42ch;margin:20px auto 32px;font-size:clamp(21px,2.15vw,30px);line-height:1.4;text-align:center}
 #join > p{margin-bottom:0}
+.updates-form{max-width:560px;margin:24px auto 0}
+.updates-form label{display:block;margin-bottom:6px;font-weight:700}
+.updates-form > div{display:flex;gap:10px;flex-wrap:wrap}
+.updates-form input{flex:1 1 220px;min-width:0;border:1px solid var(--paper);border-radius:8px;padding:10px 12px;font:inherit}
+.updates-form .btn{border:1px solid var(--paper);background:var(--paper);color:var(--ink);cursor:pointer;font-weight:700}
+.updates-form .btn:disabled{opacity:.65;cursor:wait}
+.updates-form output{display:block;margin-top:8px}
 details{border-top:1px solid;padding:22px 0}
 summary{cursor:pointer;font-weight:bold;font-size:clamp(20px,2vw,32px);letter-spacing:-.035em;list-style:none;display:flex;justify-content:space-between;gap:20px}
 summary::-webkit-details-marker{display:none}
