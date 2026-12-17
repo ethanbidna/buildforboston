@@ -52,8 +52,8 @@ async function subscribe(request, env, url) {
           to: email,
           from: { email: "hello@updates.buildforboston.com", name: "Build for Boston" },
           reply: "admin@buildforboston.com",
-          subject: "Confirm Your Build Night Updates",
-          body: '<p><a href="{{subscribeUrl}}">Confirm Build Night Updates</a></p><p>If you didn’t request this, you can ignore this email.</p>',
+          subject: "Confirm Your Build for Boston Updates",
+          body: '<p><a href="{{subscribeUrl}}">Confirm Club Updates</a></p><p>If you didn’t request this, you can ignore this email.</p>',
         }),
         signal: AbortSignal.timeout(5000),
       });
@@ -72,7 +72,7 @@ async function subscribe(request, env, url) {
       body: JSON.stringify({ email, event: "build-night-signup" }),
       signal: AbortSignal.timeout(5000),
     });
-    if (response.ok || response.status === 409) {
+    if ((response.ok && (await response.json()).success === true) || response.status === 409) {
       if (env.PLUNK_SIGN_IN_KEY) return signupResponse("Check your email to confirm your signup.");
       return signupResponse("Thanks for signing up. If you previously unsubscribed, you can rejoin from a past email.");
     }

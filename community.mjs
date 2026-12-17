@@ -68,7 +68,7 @@ function render(title, body, member, status = 200) {
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${escape(title)} | Build for Boston</title><link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css"></head>
 <body><header><a class="brand" href="/"><img width="43" height="43" src="/mark.svg" alt="">Build for Boston</a>
-<nav aria-label="Main Navigation"><a href="/#how">How It Works</a><a href="/projects">Projects</a><a href="/faq">FAQ</a></nav><a class="btn" href="/#join">Join Our Next Build Night</a></header>
+<nav aria-label="Main Navigation"><a href="/#how">How It Works</a><a href="/projects">Projects</a><a href="/faq">FAQ</a></nav><a class="btn" href="/#join">Get Club Updates</a></header>
 <main class="community"><nav class="community-nav" aria-label="Project Navigation"><a href="/projects">Browse Projects</a>${account}</nav>
 <h1 class="section-title">${escape(title)}</h1>${body}</main>
 <footer><a class="brand" href="/"><img width="36" height="36" src="/mark.svg" alt="">Build for Boston</a><a href="mailto:admin@buildforboston.com">admin@buildforboston.com</a></footer></body></html>`, {
@@ -127,7 +127,7 @@ async function directory(db, url, member) {
   const empty = params.length || page > 1 ? "No Projects Match These Filters." : "No projects have been published yet.";
   const proposal = member ? "/projects/new" : "/projects/sign-in";
   return render("Community Projects", `
-    <p class="community-intro">See what people are working on, bring an idea, or join a project that interests you.</p>
+    <p class="community-intro">See what club members are making for Greater Boston. Bring an idea or volunteer on a project that interests you.</p>
     ${buttonLink(proposal, "Propose a Project")}
     <form class="project-filters" action="/projects" method="get">
       ${selectField("subject", "Subject Area", subjects, url.searchParams.get("subject"), true)}
